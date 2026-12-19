@@ -1,0 +1,1070 @@
+{
+  "version": "cartago-demo-v1",
+  "city": "Cartago",
+  "dataMode": "illustrative",
+  "source": "docs/Catalogo_Demo_Cartago.csv",
+  "experiences": [
+    {
+      "id": "CT01",
+      "title": "Café y conversación",
+      "description": "Tomar una bebida y conversar con calma",
+      "category": "cafe",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia A",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 8,
+      "minAge": 0,
+      "primaryIntent": "compartir",
+      "secondaryIntents": [
+        "desconectarme"
+      ],
+      "energy": "low",
+      "interaction": "group",
+      "durationMinutes": 60,
+      "priceMin": 12000,
+      "priceMax": 18000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 540,
+        "closesMinute": 1320
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT02",
+      "title": "Cena tranquila en terraza",
+      "description": "Compartir una comida en ambiente tranquilo",
+      "category": "gastronomia",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia B",
+      "dataMode": "illustrative",
+      "companies": [
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 2,
+      "groupMax": 8,
+      "minAge": 0,
+      "primaryIntent": "romantico",
+      "secondaryIntents": [
+        "compartir",
+        "desconectarme"
+      ],
+      "energy": "low",
+      "interaction": "group",
+      "durationMinutes": 90,
+      "priceMin": 30000,
+      "priceMax": 38000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": false,
+      "indoors": false,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 1020,
+        "closesMinute": 1380
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT03",
+      "title": "Paseo de observación",
+      "description": "Recorrer un circuito corto y observar el entorno",
+      "category": "paseo",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia C",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 12,
+      "minAge": 0,
+      "primaryIntent": "desconectarme",
+      "secondaryIntents": [
+        "descubrir"
+      ],
+      "energy": "low",
+      "interaction": "independent",
+      "durationMinutes": 60,
+      "priceMin": 0,
+      "priceMax": 0,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": false,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 360,
+        "closesMinute": 1200
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT04",
+      "title": "Taller de color",
+      "description": "Crear una pieza sencilla con materiales incluidos",
+      "category": "taller",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia D",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 8,
+      "minAge": 6,
+      "primaryIntent": "aprender",
+      "secondaryIntents": [
+        "descubrir"
+      ],
+      "energy": "medium",
+      "interaction": "group",
+      "durationMinutes": 90,
+      "priceMin": 18000,
+      "priceMax": 20000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          3,
+          5
+        ],
+        "opensMinute": 540,
+        "closesMinute": 1080
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT05",
+      "title": "Exploración de un jardín",
+      "description": "Observar plantas y completar retos de observación",
+      "category": "naturaleza",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia E",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 12,
+      "minAge": 0,
+      "primaryIntent": "descubrir",
+      "secondaryIntents": [
+        "desconectarme"
+      ],
+      "energy": "low",
+      "interaction": "independent",
+      "durationMinutes": 60,
+      "priceMin": 0,
+      "priceMax": 0,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": false,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 480,
+        "closesMinute": 1080
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT06",
+      "title": "Juegos de mesa",
+      "description": "Escoger juegos para compartir en grupo",
+      "category": "juegos",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia F",
+      "dataMode": "illustrative",
+      "companies": [
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 2,
+      "groupMax": 8,
+      "minAge": 6,
+      "primaryIntent": "compartir",
+      "secondaryIntents": [
+        "divertirme"
+      ],
+      "energy": "medium",
+      "interaction": "group",
+      "durationMinutes": 90,
+      "priceMin": 10000,
+      "priceMax": 15000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 600,
+        "closesMinute": 1320
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT07",
+      "title": "Noche de trivia",
+      "description": "Resolver preguntas y retos en equipo",
+      "category": "juegos",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia G",
+      "dataMode": "illustrative",
+      "companies": [
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 2,
+      "groupMax": 8,
+      "minAge": 18,
+      "primaryIntent": "divertirme",
+      "secondaryIntents": [
+        "aprender"
+      ],
+      "energy": "high",
+      "interaction": "group",
+      "durationMinutes": 90,
+      "priceMin": 20000,
+      "priceMax": 25000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 1080,
+        "closesMinute": 1380
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT08",
+      "title": "Clase de baile inicial",
+      "description": "Practicar pasos sencillos con guía",
+      "category": "baile",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia H",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 12,
+      "minAge": 18,
+      "primaryIntent": "divertirme",
+      "secondaryIntents": [
+        "aprender"
+      ],
+      "energy": "high",
+      "interaction": "activity",
+      "durationMinutes": 60,
+      "priceMin": 25000,
+      "priceMax": 30000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          5,
+          6
+        ],
+        "opensMinute": 960,
+        "closesMinute": 1320
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT09",
+      "title": "Karaoke entre amigos",
+      "description": "Cantar por turnos en una sala de grupo",
+      "category": "musica",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia I",
+      "dataMode": "illustrative",
+      "companies": [
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 2,
+      "groupMax": 10,
+      "minAge": 18,
+      "primaryIntent": "divertirme",
+      "secondaryIntents": [
+        "compartir"
+      ],
+      "energy": "high",
+      "interaction": "group",
+      "durationMinutes": 120,
+      "priceMin": 28000,
+      "priceMax": 35000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": false,
+      "stepFree": false,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 1080,
+        "closesMinute": 1380
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT10",
+      "title": "Lectura con bebida",
+      "description": "Disfrutar un rato de lectura individual",
+      "category": "lectura",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia J",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja"
+      ],
+      "groupMin": 1,
+      "groupMax": 2,
+      "minAge": 12,
+      "primaryIntent": "desconectarme",
+      "secondaryIntents": [
+        "aprender"
+      ],
+      "energy": "low",
+      "interaction": "independent",
+      "durationMinutes": 60,
+      "priceMin": 8000,
+      "priceMax": 15000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 540,
+        "closesMinute": 1260
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT11",
+      "title": "Recorrido de sabores",
+      "description": "Probar una selección de bocados",
+      "category": "gastronomia",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia K",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 8,
+      "minAge": 0,
+      "primaryIntent": "comer",
+      "secondaryIntents": [
+        "descubrir"
+      ],
+      "energy": "medium",
+      "interaction": "group",
+      "durationMinutes": 90,
+      "priceMin": 25000,
+      "priceMax": 35000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 660,
+        "closesMinute": 1260
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT12",
+      "title": "Mirador y charla",
+      "description": "Hacer una pausa al aire libre y conversar",
+      "category": "paseo",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia L",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 8,
+      "minAge": 6,
+      "primaryIntent": "romantico",
+      "secondaryIntents": [
+        "desconectarme",
+        "compartir"
+      ],
+      "energy": "low",
+      "interaction": "group",
+      "durationMinutes": 60,
+      "priceMin": 0,
+      "priceMax": 0,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": false,
+      "indoors": false,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 900,
+        "closesMinute": 1200
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT13",
+      "title": "Pintura compartida",
+      "description": "Crear dos piezas y compartir ideas",
+      "category": "taller",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia M",
+      "dataMode": "illustrative",
+      "companies": [
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 2,
+      "groupMax": 6,
+      "minAge": 12,
+      "primaryIntent": "aprender",
+      "secondaryIntents": [
+        "romantico",
+        "compartir"
+      ],
+      "energy": "low",
+      "interaction": "group",
+      "durationMinutes": 120,
+      "priceMin": 35000,
+      "priceMax": 45000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 840,
+        "closesMinute": 1320
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT14",
+      "title": "Encuentro de cocina",
+      "description": "Preparar una receta guiada con ingredientes incluidos",
+      "category": "cocina",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia N",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 8,
+      "minAge": 12,
+      "primaryIntent": "aprender",
+      "secondaryIntents": [
+        "comer",
+        "compartir"
+      ],
+      "energy": "medium",
+      "interaction": "activity",
+      "durationMinutes": 120,
+      "priceMin": 50000,
+      "priceMax": 65000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 600,
+        "closesMinute": 1260
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT15",
+      "title": "Ruta de fotografía",
+      "description": "Practicar fotografía con celular durante un recorrido",
+      "category": "fotografia",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia O",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 10,
+      "minAge": 12,
+      "primaryIntent": "descubrir",
+      "secondaryIntents": [
+        "aprender"
+      ],
+      "energy": "medium",
+      "interaction": "activity",
+      "durationMinutes": 90,
+      "priceMin": 10000,
+      "priceMax": 20000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": false,
+      "indoors": false,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 480,
+        "closesMinute": 1080
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT16",
+      "title": "Movimiento en el parque",
+      "description": "Realizar ejercicios suaves de movimiento guiado",
+      "category": "movimiento",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia P",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 12,
+      "minAge": 6,
+      "primaryIntent": "divertirme",
+      "secondaryIntents": [
+        "desconectarme"
+      ],
+      "energy": "medium",
+      "interaction": "activity",
+      "durationMinutes": 60,
+      "priceMin": 0,
+      "priceMax": 0,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": false,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 420,
+        "closesMinute": 1080
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT17",
+      "title": "Cuentos en familia",
+      "description": "Escuchar historias y participar en pequeños juegos",
+      "category": "lectura",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia Q",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 12,
+      "minAge": 0,
+      "primaryIntent": "descubrir",
+      "secondaryIntents": [
+        "compartir",
+        "aprender"
+      ],
+      "energy": "low",
+      "interaction": "activity",
+      "durationMinutes": 60,
+      "priceMin": 8000,
+      "priceMax": 12000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 540,
+        "closesMinute": 1080
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "CT18",
+      "title": "Picnic preparado",
+      "description": "Compartir una canasta de alimentos al aire libre",
+      "category": "gastronomia",
+      "city": "Cartago",
+      "locationLabel": "Zona ficticia R",
+      "dataMode": "illustrative",
+      "companies": [
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 2,
+      "groupMax": 6,
+      "minAge": 0,
+      "primaryIntent": "compartir",
+      "secondaryIntents": [
+        "romantico",
+        "comer"
+      ],
+      "energy": "low",
+      "interaction": "group",
+      "durationMinutes": 90,
+      "priceMin": 20000,
+      "priceMax": 28000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": false,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 600,
+        "closesMinute": 1080
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "EV01",
+      "title": "Concierto de sábado",
+      "description": "Escuchar música en vivo en un evento de horario fijo",
+      "category": "musica",
+      "city": "Cartago",
+      "locationLabel": "Recinto ficticio S",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 12,
+      "minAge": 18,
+      "primaryIntent": "divertirme",
+      "secondaryIntents": [
+        "compartir"
+      ],
+      "energy": "high",
+      "interaction": "activity",
+      "durationMinutes": 90,
+      "priceMin": 20000,
+      "priceMax": 30000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": false,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "event",
+      "schedule": {
+        "kind": "event",
+        "startsAt": "2027-01-16T20:00:00-05:00",
+        "endsAt": "2027-01-16T21:30:00-05:00"
+      },
+      "audienceAgeBands": [
+        "18_24",
+        "25_34"
+      ],
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "EV02",
+      "title": "Encuentro de cuentos",
+      "description": "Participar en una sesión familiar con inicio definido",
+      "category": "lectura",
+      "city": "Cartago",
+      "locationLabel": "Recinto ficticio T",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "pareja",
+        "amigos",
+        "familia"
+      ],
+      "groupMin": 1,
+      "groupMax": 12,
+      "minAge": 0,
+      "primaryIntent": "descubrir",
+      "secondaryIntents": [
+        "aprender",
+        "compartir"
+      ],
+      "energy": "low",
+      "interaction": "activity",
+      "durationMinutes": 60,
+      "priceMin": 8000,
+      "priceMax": 10000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": true,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "event",
+      "schedule": {
+        "kind": "event",
+        "startsAt": "2027-01-17T10:00:00-05:00",
+        "endsAt": "2027-01-17T11:00:00-05:00"
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "general",
+      "status": "active"
+    },
+    {
+      "id": "EV03",
+      "title": "Encuentro para conocer personas",
+      "description": "Participar voluntariamente en una actividad social para adultos",
+      "category": "social",
+      "city": "Cartago",
+      "locationLabel": "Recinto ficticio U",
+      "dataMode": "illustrative",
+      "companies": [
+        "solo",
+        "amigos"
+      ],
+      "groupMin": 1,
+      "groupMax": 8,
+      "minAge": 18,
+      "primaryIntent": "conocer_personas",
+      "secondaryIntents": [
+        "divertirme"
+      ],
+      "energy": "high",
+      "interaction": "activity",
+      "durationMinutes": 90,
+      "priceMin": 25000,
+      "priceMax": 35000,
+      "currency": "COP",
+      "priceBasis": "person",
+      "noAlcohol": false,
+      "stepFree": true,
+      "indoors": true,
+      "kind": "event",
+      "schedule": {
+        "kind": "event",
+        "startsAt": "2027-01-16T21:00:00-05:00",
+        "endsAt": "2027-01-16T22:30:00-05:00"
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "coqueteo",
+      "status": "active"
+    },
+    {
+      "id": "AC01",
+      "title": "Escapada íntima en pareja",
+      "description": "Usar alojamiento privado durante dos horas para una pareja adulta",
+      "category": "alojamiento",
+      "city": "Cartago",
+      "locationLabel": "Alojamiento ficticio V",
+      "dataMode": "illustrative",
+      "companies": [
+        "pareja"
+      ],
+      "groupMin": 2,
+      "groupMax": 2,
+      "minAge": 18,
+      "primaryIntent": "intimidad",
+      "secondaryIntents": [
+        "romantico"
+      ],
+      "energy": "low",
+      "interaction": "group",
+      "durationMinutes": 120,
+      "priceMin": 80000,
+      "priceMax": 120000,
+      "currency": "COP",
+      "priceBasis": "group",
+      "noAlcohol": true,
+      "stepFree": false,
+      "indoors": true,
+      "kind": "recurring",
+      "schedule": {
+        "kind": "recurring",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "opensMinute": 600,
+        "closesMinute": 1380
+      },
+      "audienceAgeBands": null,
+      "discoveryScope": "intimidad",
+      "status": "active"
+    }
+  ],
+  "diagnostics": []
+}

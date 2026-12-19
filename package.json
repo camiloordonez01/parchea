@@ -1,0 +1,38 @@
+{
+  "name": "parchea",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0 <25",
+    "npm": ">=11.0.0 <12"
+  },
+  "packageManager": "npm@11.16.0",
+  "scripts": {
+    "catalog:build": "node scripts/build-catalog.mjs",
+    "predev": "npm run catalog:build",
+    "dev": "vite",
+    "pretest": "npm run catalog:build",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prebuild": "npm run catalog:build",
+    "build": "npm run typecheck && vite build",
+    "test:e2e": "playwright test --project=chromium",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "csv-parse": "7.0.3",
+    "typescript": "7.0.2",
+    "vite": "8.4.3",
+    "vitest": "5.1.2"
+  }
+}
